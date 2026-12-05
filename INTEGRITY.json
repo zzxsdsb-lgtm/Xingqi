@@ -1,0 +1,108 @@
+{
+  "build": "final-v3-20261205",
+  "title": "星栖",
+  "source": {
+    "filename": "xingqi-keepsake-sunrise-v3(1).html",
+    "bytes": 41776219,
+    "sha256": "09a3dfe913f136e9908d7afefa9465631cdb141ed359ac75d30520f147ca29ce"
+  },
+  "sunrise": {
+    "mime": "image/png",
+    "width": 2047,
+    "height": 951,
+    "rawBytes": 2580908,
+    "sha256": "7024781beb6ac5e80bcced7ee77e725a58ea5037ad27a9b0b77648f6d6bf28e4",
+    "dataUriSha256": "2104ac6e5fe727a245d428a6a492f4936b60a77b8f15a2f45f6c355e22f79c61",
+    "inlineStyleUnchanged": true,
+    "inlineStyle": "left:8044.11829px;top:-210.78847px;width:3667.88171px;height:1697.00400px;-webkit-mask-image:linear-gradient(to right,transparent 1.79183px,#000 56.79183px);mask-image:linear-gradient(to right,transparent 1.79183px,#000 56.79183px)",
+    "worldLeft": "8044.11829",
+    "mobileLayerLeft": "7973",
+    "mobileRelativeLeft": "71.11829",
+    "worldPositionUnchanged": true
+  },
+  "mediaIntegrity": {
+    "sourceCount": 212,
+    "packageCount": 212,
+    "allMatch": true,
+    "sourceMultisetSha256": "ef24cc17dd6058bf61c7718c7f4144609bc08b18b20ff7e0de51985416d21693",
+    "packageMultisetSha256": "ef24cc17dd6058bf61c7718c7f4144609bc08b18b20ff7e0de51985416d21693",
+    "method": "Exact complete image/audio data URI multiset comparison; no image or audio re-encoding"
+  },
+  "references": {
+    "count": 25,
+    "groups": 4,
+    "previousDialogExactlyPreserved": true
+  },
+  "compatibility": {
+    "scripts": "Relative classic scripts at original execution positions",
+    "fileProtocol": "No network dependency or local server required",
+    "mobileTouch": "Native horizontal scrolling with touch glyph pinning",
+    "mobileResources": "Scene-window image hydration; bounded audio buffers; bounded sunrise compositor",
+    "deferredSceneImages": 31,
+    "actualIPhoneSafariTested": false
+  },
+  "validation": {
+    "scriptSyntax": "All external scripts pass node --check",
+    "originalCssIsPreservedPrefix": true,
+    "unchangedStoryAndDataScripts": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11
+    ],
+    "allFilesBelow25MiB": true,
+    "indexBytes": 26152684
+  },
+  "files": {
+    ".nojekyll": {
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "README.txt": {
+      "bytes": 3618,
+      "sha256": "4351dcb7fc6a5182a66b792304167416dcc2e22092d2277ed7faa65f55752984"
+    },
+    "assets/REFERENCES-FONT-LICENSE.txt": {
+      "bytes": 4253,
+      "sha256": "636fd590e550d4b6f1da7a7660adc6015921b2280f1279c8690c1b6ff19e45a9"
+    },
+    "assets/content-data.js": {
+      "bytes": 3242121,
+      "sha256": "57d6abdd05807e8a0feb8e1af3be0915533bce74878ce8c6eb62ca54a9ff166a"
+    },
+    "assets/image-window.js": {
+      "bytes": 3623,
+      "sha256": "63227a0803f466468bfd0ee0e120dd11c6e98b8987c6eed2cd02150cc85f971d"
+    },
+    "assets/reader.js": {
+      "bytes": 51922,
+      "sha256": "c82881c384ccc8e73ed280e15a8eb264ef6e02233de4e5442fb737659f9406bf"
+    },
+    "assets/references.js": {
+      "bytes": 2818,
+      "sha256": "0cb75b49e0ed341638fb52b7e0ab11186b0e440ddf5bd447a778db188a1dbfe7"
+    },
+    "assets/sound-data.js": {
+      "bytes": 10549610,
+      "sha256": "9b48c4a2d654afead050a498f1f7523407a80d37d4627724e8c5106f76862ba2"
+    },
+    "assets/soundscape.js": {
+      "bytes": 26015,
+      "sha256": "8bf671f10ccb5ba0fe1729ef67d07a8a40bc96b45db6ccc3ce5a3cf1d2cf3a1b"
+    },
+    "assets/styles.css": {
+      "bytes": 2171007,
+      "sha256": "ec23ec054b6fc7c6b2114e3f68ece830a4faa7e925efe7b77b0c1f8bd21022c1"
+    },
+    "index.html": {
+      "bytes": 26152684,
+      "sha256": "bbcd070c2004c889fb50e44d154b5ef28538b65e9bb9b7b94cf7e51a4eeb81e2"
+    }
+  }
+}
